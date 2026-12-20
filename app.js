@@ -329,6 +329,7 @@ en: {
   progNoDataBody:"Complete your first assessment and this page will graph every parameter as it changes.",
   progStartBtn:"Start my assessment",
   progCount:"{n} assessments recorded",
+  exTickHint:"done today — tap the circle beside each exercise when you finish it",
   progFooter:"Your shoulder will not improve every day. Look for progress across weeks.",
   chartEmpty:"One more entry and this graph appears. Frozen shoulder moves week to week, not day to day.",
   charts:{
@@ -665,6 +666,7 @@ th: {
   progNoDataBody:"ทำแบบประเมินครั้งแรก แล้วหน้านี้จะแสดงกราฟของแต่ละตัวชี้วัดตามการเปลี่ยนแปลง",
   progStartBtn:"เริ่มทำแบบประเมิน",
   progCount:"บันทึกผลการประเมินแล้ว {n} ครั้ง",
+  exTickHint:"ท่าที่ทำแล้ววันนี้ — ทำท่าไหนเสร็จ แตะวงกลมหน้าท่านั้น",
   progFooter:"ไหล่ของคุณจะไม่ดีขึ้นทุกวัน ให้มองความก้าวหน้าเป็นรายสัปดาห์",
   chartEmpty:"เมื่อมีข้อมูลอีกหนึ่งครั้ง กราฟนี้จะปรากฏขึ้น ภาวะข้อไหล่ติดเปลี่ยนแปลงเป็นรายสัปดาห์ ไม่ใช่รายวัน",
   charts:{
@@ -1483,7 +1485,7 @@ function renderExerciseList(){
   const doneCount = list.filter(x=>doneSet.has(x.id)).length;
 
   document.getElementById('ex-progress-fill').style.width = (list.length ? (doneCount/list.length*100) : 0) + '%';
-  document.getElementById('ex-progress-label').textContent = `${doneCount} / ${list.length}`;
+  document.getElementById('ex-progress-label').textContent = `${doneCount} / ${list.length} ${c.exTickHint}`;
 
   document.getElementById('ex-list').innerHTML = list.map((x,idx)=>{
     const done = doneSet.has(x.id);
