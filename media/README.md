@@ -97,3 +97,15 @@ renaming or deleting one leaves a gap on the page.
 | `fs-about-hero.jpg` | About tab, "What is frozen shoulder?" |
 | `fs-about-anatomy.jpg` | About tab, "Possible causes" |
 | `rueortho-logo.png` | Resources tab, clinic website card |
+
+### Anatomy on the About tab
+
+Optional: each appears once its file is uploaded, like the topic slots.
+
+| Where | Image | Video |
+|---|---|---|
+| "Possible causes" | `fs-about-anatomy.jpg` (always shown) | `fs-about-anatomy.mp4` |
+| Stage 1, Pre-freezing | `fs-stage-1.jpg` | `fs-stage-1.mp4` |
+| Stage 2, Freezing | `fs-stage-2.jpg` | `fs-stage-2.mp4` |
+| Stage 3, Frozen | `fs-stage-3.jpg` | `fs-stage-3.mp4` |
+| Stage 4, Thawing | `fs-stage-4.jpg` | `fs-stage-4.mp4` |
