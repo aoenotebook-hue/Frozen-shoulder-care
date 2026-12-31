@@ -257,6 +257,7 @@ en: {
   aboutTitle:"What is frozen shoulder?",
   aboutBody:"Frozen shoulder (adhesive capsulitis) happens when the capsule surrounding your shoulder joint thickens and tightens, so the joint stiffens and movement becomes painful and limited. It usually settles on its own over time, though recovery can take many months to a few years.",
   causesTitle:"What causes it",
+  anatomyCaption:"A normal shoulder. The pale sleeve around the joint (the capsule) is loose, so the arm moves freely.",
   causesList:[
     "Often no clear cause is found.",
     "More common with diabetes and thyroid conditions.",
@@ -594,6 +595,7 @@ th: {
   aboutTitle:"ภาวะข้อไหล่ติดคืออะไร",
   aboutBody:"ภาวะข้อไหล่ติด (adhesive capsulitis) เกิดจากเยื่อหุ้มข้อไหล่หนาตัวและตึงขึ้น ทำให้ข้อไหล่ติดขัด เคลื่อนไหวได้น้อยลงและรู้สึกเจ็บ อาการมักค่อย ๆ ดีขึ้นเองตามเวลา แต่การฟื้นตัวอาจใช้เวลาหลายเดือนถึงหลายปี",
   causesTitle:"สาเหตุที่อาจเกี่ยวข้อง",
+  anatomyCaption:"ข้อไหล่ปกติ เยื่อหุ้มข้อสีขาวรอบข้อยังหลวม แขนจึงขยับได้เต็มที่",
   causesList:[
     "ส่วนใหญ่ไม่พบสาเหตุที่ชัดเจน",
     "พบได้บ่อยขึ้นในผู้ที่เป็นเบาหวานหรือโรคไทรอยด์",
@@ -814,7 +816,7 @@ function scheduleMediaRepaint(){
   if(mediaRepaintTimer) return;
   mediaRepaintTimer = setTimeout(()=>{
     mediaRepaintTimer = null;
-    renderExerciseList(); renderSleep(); renderSelfCare();
+    renderExerciseList(); renderSleep(); renderSelfCare(); renderAbout();
   }, 80);
 }
 /* For values dropped into an HTML attribute, including the data-arg
@@ -1750,6 +1752,13 @@ function renderAbout(){
   const c = CONTENT[STATE.lang];
   const stage = currentStageIndex();
 
+  // The still is in the page itself; it becomes a player once a clip exists.
+  discoverMedia('fs-about-anatomy.mp4', VIDEO_DIR);
+  if(hasVideo('fs-about-anatomy.mp4')){
+    const slot = mediaSlot('fs-about-anatomy.jpg', 'fs-about-anatomy.mp4');
+    if(slot) document.getElementById('about-anatomy').innerHTML = slot;
+  }
+
   document.getElementById('causes-list').innerHTML =
     c.causesList.map(x=>`<div class="goal-item"><div class="goal-num">•</div><div>${x}</div></div>`).join('');
 
@@ -1761,6 +1770,7 @@ function renderAbout(){
         <div class="stage-months">${c.phaseMonths[i]}</div>
         <div class="stage-line"><b>${c.phaseWhatLabel}:</b> ${c.phaseWhat[i]}</div>
         <div class="stage-line"><b>${c.phaseSymptomsLabel}:</b> ${c.phaseSymptoms[i]}</div>
+        ${mediaSlot(`fs-stage-${i+1}.jpg`, `fs-stage-${i+1}.mp4`)}
       </div>
     </div>`).join('');
 
