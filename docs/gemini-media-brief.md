@@ -26,6 +26,11 @@ the approved image so the anatomy and the character carry over.
 | `fs-stage-3` (jpg, mp4) | Frozen: redness fading, capsule thick and tight, lower fold gone, arm lifts only part way |
 | `fs-stage-4` (jpg, mp4) | Thawing: capsule loosening, lower fold returning, arm lifts higher |
 
+The pictures and clips in this section are done. The clips were made by
+blending the approved pictures into each other, not in Gemini. If a stage
+picture changes, its clip, the next stage's clip and `fs-about-anatomy.mp4`
+must be rebuilt.
+
 Style block, paste first every time:
 
 > Photorealistic medical 3D render of a right human shoulder, front view, skin
@@ -43,22 +48,16 @@ rotates naturally as the arm lifts."
 
 | File | Problem now | Action to show |
 |---|---|---|
-| `fs-05-wall-slide.mp4` | A different man, and a Gemini mark in the corner | Forearm on the wall, slide up to a comfortable height, slide down, twice |
-| `fs-14-loaded-carry.mp4` | He stands still | Walks tall across the room with a bag at his side |
-| `fs-16-level2-everyday-reach.mp4` | Pulls an unclear object off the wall | Takes a folded towel from a shelf at head height and puts it back |
 | `fs-selfcare-04-showering.mp4` | Showers in a T-shirt | Good arm washes his back with a long-handled sponge, sore arm hangs relaxed; sleeveless top |
 | `fs-sleep-01-back-supported.mp4` | Sleeves change length | On his back, pillow under the sore forearm |
-| `fs-sleep-02-side-lying-pillow.mp4` | Sleeves change length | On the good side, sore arm resting forward on a pillow |
-| `fs-sleep-04-night-waking-mobility.mp4` | Sleeves change length, barely moves | Leans on the bedside table and lets the sore arm swing gently |
 
 ### C. Clips that do not exist yet
 
 | File | Action to show |
 |---|---|
 | `fs-17-level3-load.mp4` | Lifts a light box from the counter and carries it close to his body |
-| `fs-18-level4-return-to-life.mp4` | Hangs a shirt on a rail at head height |
 
-### D. Same-character picture
+### D. Same-character picture (done)
 
 `fs-about-hero.jpg` shows a woman. Redraw it with the same man, reaching for a
 shelf and stopping with a hand on his sore shoulder.

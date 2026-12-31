@@ -257,7 +257,7 @@ en: {
   aboutTitle:"What is frozen shoulder?",
   aboutBody:"Frozen shoulder (adhesive capsulitis) happens when the capsule surrounding your shoulder joint thickens and tightens, so the joint stiffens and movement becomes painful and limited. It usually settles on its own over time, though recovery can take many months to a few years.",
   causesTitle:"What causes it",
-  anatomyCaption:"A normal shoulder. The pale sleeve around the joint (the capsule) is loose, so the arm moves freely.",
+  anatomyCaption:"A normal shoulder. The pale sleeve around the joint (the capsule) is loose, so the arm moves freely. Play the video to see how it changes through the four stages.",
   causesList:[
     "Often no clear cause is found.",
     "More common with diabetes and thyroid conditions.",
@@ -595,7 +595,7 @@ th: {
   aboutTitle:"ภาวะข้อไหล่ติดคืออะไร",
   aboutBody:"ภาวะข้อไหล่ติด (adhesive capsulitis) เกิดจากเยื่อหุ้มข้อไหล่หนาตัวและตึงขึ้น ทำให้ข้อไหล่ติดขัด เคลื่อนไหวได้น้อยลงและรู้สึกเจ็บ อาการมักค่อย ๆ ดีขึ้นเองตามเวลา แต่การฟื้นตัวอาจใช้เวลาหลายเดือนถึงหลายปี",
   causesTitle:"สาเหตุที่อาจเกี่ยวข้อง",
-  anatomyCaption:"ข้อไหล่ปกติ เยื่อหุ้มข้อสีขาวรอบข้อยังหลวม แขนจึงขยับได้เต็มที่",
+  anatomyCaption:"ข้อไหล่ปกติ เยื่อหุ้มข้อสีขาวรอบข้อยังหลวม แขนจึงขยับได้เต็มที่ กดเล่นวิดีโอเพื่อดูการเปลี่ยนแปลงทั้ง 4 ระยะ",
   causesList:[
     "ส่วนใหญ่ไม่พบสาเหตุที่ชัดเจน",
     "พบได้บ่อยขึ้นในผู้ที่เป็นเบาหวานหรือโรคไทรอยด์",
