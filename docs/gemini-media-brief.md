@@ -44,14 +44,14 @@ Then one line from the table. For motion add: "Locked camera, 10 seconds, slow
 smooth movement. The ball stays centred in the socket; the shoulder blade
 rotates naturally as the arm lifts."
 
-### B. Clips that must be replaced
+### B. Clips that must be replaced (done)
 
 | File | Problem now | Action to show |
 |---|---|---|
 | `fs-selfcare-04-showering.mp4` | Showers in a T-shirt | Good arm washes his back with a long-handled sponge, sore arm hangs relaxed; sleeveless top |
 | `fs-sleep-01-back-supported.mp4` | Sleeves change length | On his back, pillow under the sore forearm |
 
-### C. Clips that do not exist yet
+### C. Clips that do not exist yet (done)
 
 | File | Action to show |
 |---|---|
