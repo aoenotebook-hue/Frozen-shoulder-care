@@ -1004,7 +1004,7 @@ window.addEventListener('appinstalled', ()=>{
   updateAddHomeEntry();
 });
 if('serviceWorker' in navigator){
-  window.addEventListener('load', ()=>{ navigator.serviceWorker.register('/sw.js').catch(()=>{}); });
+  window.addEventListener('load', ()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });
 }
 
 // Symbols drawn to match what the phone shows: iOS Share and "Add to Home
@@ -1046,7 +1046,7 @@ async function acceptAddHome(){
   document.getElementById('addhome-steps').classList.remove('hidden');
 }
 // LINE opens a link in the phone's own browser when it carries this flag.
-function openInExternalBrowser(){ location.href = location.origin + '/?openExternalBrowser=1'; }
+function openInExternalBrowser(){ location.href = location.origin + location.pathname + '?openExternalBrowser=1'; }
 
 function closeAddHomePrompt(){
   document.getElementById('addhome-modal').classList.add('hidden');
