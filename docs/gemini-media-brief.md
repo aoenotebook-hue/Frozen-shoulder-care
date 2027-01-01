@@ -88,7 +88,7 @@ Sleep clips: long-sleeved light grey pyjamas from first frame to last.
 1. Same filename into `media/`. It replaces the old file; keep no copies.
 2. The About tab already has places for the stage and anatomy files; they
    appear as soon as the files are in `media/`.
-3. Website (`aoenotebook-hue/rueortho`, easyortho.org): clips go to
+3. Website (`aoenotebook-hue/rueortho`, easybone.org): clips go to
    `public/media/frozen-shoulder/`, pictures to
    `src/assets/conditions/frozen-shoulder/`, under the names already used there.
    Rebuild the posters with `scripts/make-video-posters.mjs`, check that each
